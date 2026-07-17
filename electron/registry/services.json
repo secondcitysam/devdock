@@ -1,0 +1,67 @@
+[
+  {
+    "name": "PBL Portal",
+    "description": "Official university services",
+    "url": "https://sparktrack-mini-8pjs.vercel.app/",
+    "institution": "MIT ADT University",
+    "author": "Admin",
+    "category": "Official",
+    "version": "1.0",
+    "type": "external"
+  },
+  {
+    "name": "Logic Gap - DSA",
+    "description": "Adaptive DSA Pattern Trainer",
+    "url": "http://dsa.samyakbuilds.in/",
+    "institution": "Department of IT, MIT SOC",
+    "author": "Swagata Routh & Vaidehi Hulage",
+    "category": "Project",
+    "version": "1.0",
+    "type": "default"
+  },
+   {
+    "name": "API Labs",
+    "description": "Resource Optimal API Testing",
+    "url": "https://apilab.shribuilds.in/",
+    "institution": "Department of IT, MIT SOC",
+    "author": "Sanskrti Singh & Durvankur Devikar",
+    "category": "Project",
+    "version": "1.0",
+    "type": "default"
+  },
+
+  {
+    "name": "Quiz Forge",
+    "description": "Exam Revision Prep",
+    "url": "https://quizforge.shribuilds.in/",
+    "institution": "Department of IT, MIT SOC",
+    "author": "Shrinivas Sherikar & Rahul Joshi",
+    "category": "Project",
+    "version": "1.0",
+    "type": "default"
+  },
+   {
+    "name": "Object Oriented Practise",
+    "description": "OOPS Conceptual Practice",
+    "url": "https://oop-simulator.onrender.com/",
+    "institution": "Department of IT, MIT SOC",
+    "author": "Rahul Joshi & Durvankur Devikar",
+    "category": "Project",
+    "version": "1.0",
+    "type": "default"
+  },
+     {
+    "name": "JAVA Code Editor",
+    "description": "Practical Examination Use",
+    "url": "https://editor.samyakbuilds.in/",
+    "institution": "Department of IT, MIT SOC",
+    "author": "Swagata Routh & Vaidehi Hulage",
+    "category": "Project",
+    "version": "1.0",
+    "type": "default"
+  }
+]
+
+
+
+

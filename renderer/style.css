@@ -1,0 +1,629 @@
+/* ===============================
+   GLOBAL DESIGN SYSTEM
+=============================== */
+
+:root{
+
+--bg-main:#0b0d12;
+--bg-panel:#12151d;
+--bg-card:#161a23;
+
+--border-soft:#242836;
+
+--text-primary:#f2f4f8;
+--text-secondary:#a2a8b6;
+--text-muted:#6e7484;
+
+--accent:#6a8cff;
+
+--radius:18px;
+
+}
+
+body{
+
+margin:0;
+
+font-family:"Inter",system-ui,sans-serif;
+
+background:
+radial-gradient(circle at 20% 10%, #141826 0%, transparent 40%),
+radial-gradient(circle at 80% 90%, #141926 0%, transparent 40%),
+var(--bg-main);
+
+color:var(--text-primary);
+
+}
+
+
+/* ===============================
+   APP SHELL
+=============================== */
+
+.app-shell{
+
+max-width:1500px;
+
+margin:auto;
+
+padding:40px;
+
+}
+
+
+/* ===============================
+   HERO HEADER PANEL
+=============================== */
+
+.hero-header{
+
+background:linear-gradient(
+160deg,
+#141822,
+#11141c
+);
+
+border:1px solid var(--border-soft);
+
+border-radius:var(--radius);
+
+padding:34px 36px;
+
+margin-bottom:42px;
+
+box-shadow:
+0 30px 60px rgba(0,0,0,.65),
+0 0 0 1px rgba(255,255,255,.02) inset;
+
+}
+
+.hero-content{
+
+max-width:900px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+
+/* ===============================
+   BRAND AREA
+=============================== */
+
+.brand{
+
+display:flex;
+
+align-items:center;
+
+gap:16px;
+
+}
+
+.brand-logo{
+
+width:42px;
+height:42px;
+
+border-radius:10px;
+
+background:linear-gradient(
+135deg,
+#6a8cff,
+#4665ff
+);
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-weight:600;
+
+color:white;
+
+font-size:18px;
+
+}
+
+.brand-text{
+
+display:flex;
+flex-direction:column;
+
+}
+
+.brand-title{
+
+font-size:30px;
+
+font-weight:600;
+
+letter-spacing:-0.4px;
+
+}
+
+.brand-subtitle{
+
+font-size:14px;
+
+color:var(--text-secondary);
+
+}
+
+
+/* TEAM NAME */
+
+.team-credit{
+
+font-size:13px;
+
+color:var(--text-muted);
+
+margin-top:-6px;
+
+}
+
+
+/* ===============================
+   SEARCH BAR
+=============================== */
+
+.search-wrapper{
+
+display:flex;
+
+gap:10px;
+
+width:620px;
+
+}
+
+.search-input{
+
+flex:1;
+
+padding:14px 16px;
+
+border-radius:12px;
+
+border:1px solid var(--border-soft);
+
+background:var(--bg-panel);
+
+color:var(--text-primary);
+
+font-size:14px;
+
+}
+
+.search-input:focus{
+
+outline:none;
+
+border-color:var(--accent);
+
+box-shadow:0 0 0 1px rgba(106,140,255,.4);
+
+}
+
+.search-btn{
+
+padding:10px 20px;
+
+border-radius:12px;
+
+border:none;
+
+background:linear-gradient(
+135deg,
+#6a8cff,
+#4d6dff
+);
+
+color:white;
+
+font-weight:500;
+
+}
+
+
+/* ===============================
+   MODE TOGGLE
+=============================== */
+
+.mode-toggle{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.mode-btn{
+
+border:1px solid var(--border-soft);
+
+background:var(--bg-panel);
+
+color:var(--text-secondary);
+
+padding:6px 18px;
+
+border-radius:30px;
+
+font-size:13px;
+
+cursor:pointer;
+
+}
+
+.mode-btn.active{
+
+background:var(--accent);
+
+border:none;
+
+color:white;
+
+}
+
+
+/* ===============================
+   SERVICES SECTION
+=============================== */
+
+.services-section{
+
+margin-bottom:46px;
+
+}
+
+.section-header{
+
+margin-bottom:20px;
+
+}
+
+.section-title{
+
+font-size:17px;
+
+font-weight:500;
+
+color:var(--text-secondary);
+
+}
+
+
+/* ===============================
+   SERVICES GRID
+=============================== */
+
+.services-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+
+gap:26px;
+
+}
+
+
+/* ===============================
+   SERVICE CARD
+=============================== */
+
+.service-card{
+
+background:linear-gradient(
+165deg,
+#1b2030,
+#151925
+);
+
+border-radius:var(--radius);
+
+padding:30px;
+
+border:1px solid var(--border-soft);
+
+cursor:pointer;
+
+transition:
+transform .25s ease,
+box-shadow .25s ease,
+border-color .25s ease;
+
+position:relative;
+
+overflow:hidden;
+
+transform-style:preserve-3d;
+
+}
+
+/* Hover depth */
+
+.service-card:hover{
+
+transform:translateY(-8px) scale(1.02);
+
+border-color:rgba(106,140,255,.45);
+
+box-shadow:
+0 35px 70px rgba(0,0,0,.75),
+0 0 25px rgba(106,140,255,.18);
+
+}
+
+
+/* LIGHT REFLECTION */
+
+.service-card::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:radial-gradient(
+circle at var(--x) var(--y),
+rgba(255,255,255,.08),
+transparent 45%
+);
+
+opacity:0;
+
+transition:opacity .2s ease;
+
+pointer-events:none;
+
+}
+
+.service-card:hover::after{
+
+opacity:1;
+
+}
+
+
+/* ICON BADGE */
+
+.service-icon{
+
+width:52px;
+height:52px;
+
+border-radius:14px;
+
+background:rgba(106,140,255,.14);
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+margin-bottom:18px;
+
+transition:all .25s ease;
+
+}
+
+.service-card:hover .service-icon{
+
+background:rgba(106,140,255,.22);
+
+transform:scale(1.05);
+
+}
+
+.service-icon svg{
+
+width:22px;
+height:22px;
+
+stroke:#7da0ff;
+
+}
+
+
+
+
+/* SERVICE TEXT */
+
+.service-title{
+
+font-size:18px;
+
+font-weight:600;
+
+margin-bottom:6px;
+
+}
+
+.service-desc{
+
+font-size:14px;
+
+color:var(--text-secondary);
+
+margin-bottom:14px;
+
+}
+
+.service-meta{
+
+font-size:13px;
+
+color:var(--text-muted);
+
+}
+
+.service-type{
+
+margin-top:8px;
+
+font-size:11px;
+
+color:var(--accent);
+
+font-weight:600;
+
+text-transform:uppercase;
+
+}
+
+
+/* ===============================
+   VIEWER CONTAINER
+=============================== */
+
+.viewer-container{
+
+background:var(--bg-panel);
+
+border-radius:var(--radius);
+
+border:1px solid var(--border-soft);
+
+overflow:hidden;
+
+box-shadow:0 30px 80px rgba(0,0,0,.7);
+
+}
+
+
+/* ===============================
+   VIEWER TOOLBAR
+=============================== */
+
+.viewer-toolbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:12px 16px;
+
+border-bottom:1px solid var(--border-soft);
+
+background:#10131a;
+
+}
+
+.viewer-label{
+
+font-size:13px;
+
+color:var(--text-secondary);
+
+}
+
+.viewer-actions{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.viewer-btn{
+
+border:1px solid var(--border-soft);
+
+background:#181c25;
+
+color:var(--text-secondary);
+
+padding:6px 14px;
+
+border-radius:8px;
+
+font-size:13px;
+
+cursor:pointer;
+
+}
+
+.viewer-btn:hover{
+
+background:#202534;
+
+color:white;
+
+}
+
+.viewer-btn.danger:hover{
+
+background:#ff4d4d;
+
+border-color:#ff4d4d;
+
+color:white;
+
+}
+
+
+/* ===============================
+   WEBVIEW
+=============================== */
+
+.service-view{
+
+width:100%;
+
+height:540px;
+
+border:none;
+
+background:black;
+
+}
+
+
+/* ===============================
+   FULLSCREEN VIEW
+=============================== */
+
+.fullscreen-mode{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:#0a0c11;
+
+z-index:9999;
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.fullscreen-mode .service-view{
+
+flex:1;
+
+height:100%;
+
+}

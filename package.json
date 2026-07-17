@@ -1,0 +1,35 @@
+{
+  "name": "university-browser",
+  "version": "1.0.0",
+  "description": "Centralized University Services Browser",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.1.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+"build": {
+  "appId": "com.samyak.universitybrowser",
+  "productName": "University Browser",
+  "directories": {
+    "output": "dist"
+  },
+  "files": ["**/*"],
+  "win": {
+    "target": "nsis"
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false
+  },
+  "publish": null
+}
+}
